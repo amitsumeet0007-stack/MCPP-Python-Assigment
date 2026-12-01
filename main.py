@@ -15,4 +15,4 @@ elif choice == '3':
 elif choice == '4':
     print("Exiting program.")
 else:
-    print("Exit the program")
+    print("Invalid choice. Try again.")
