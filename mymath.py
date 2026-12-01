@@ -1,6 +1,6 @@
-# mymath.py
 
-# Function to find factorial
+
+
 def factorial(n):
     if n < 0:
         return "Factorial is not possible for negative numbers"
@@ -11,8 +11,6 @@ def factorial(n):
 
     return result
 
-
-# Function to check prime number
 def is_prime(n):
     if n <= 1:
         return False
@@ -22,9 +20,6 @@ def is_prime(n):
             return False
 
     return True
-
-
-# Function to reverse a number
 def reverse_number(n):
     rev = 0
 
