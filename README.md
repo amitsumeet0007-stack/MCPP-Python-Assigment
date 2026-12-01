@@ -1,4 +1,4 @@
- MCPP Python Assignment
+ MCPP Python Assignment.
 
 Student Details
 
@@ -6,7 +6,7 @@ Name: Sumeet A H
 
 USN:MT26CI106
 
-Section:F
+Section: F
 
 Assignment Programs
 
