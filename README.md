@@ -9,276 +9,215 @@ Student Information
 
 ---
 
-Introduction
+About This Assignment
 
-Python is a popular high-level programming language known for its simple syntax and easy readability.
+This repository contains three Python programming tasks completed as part of the Modern Computing and Python Programming assignment.
 
-This assignment consists of three practical Python programs developed to understand the fundamental concepts of programming.
+The main purpose of this assignment is to develop programming skills and understand how Python concepts are applied to solve basic mathematical and logical problems.
 
-The programs demonstrate the use of functions, loops, conditional statements, arithmetic operators, and user-defined modules.
+Programs Included
 
-List of Programs
-
-1. Simple Calculator – "calculator.py"
-2. Multiplication Tables Using Nested Loops – "patterns.py"
-3. Mathematical Operations Using Python Modules – "mymath.py" and "main.py"
+1. Simple Calculator – Performs basic arithmetic calculations.
+2. Multiplication Table Generator – Uses nested loops to generate multiplication tables from 1 to 10.
+3. Python Module Application – Demonstrates the creation and use of reusable functions through Python modules.
 
 ---
 
 Q1. Simple Calculator ("calculator.py")
 
-Aim
+Objective
 
-To develop a menu-driven calculator using Python functions to perform addition, subtraction, multiplication, and division.
+To develop a menu-based calculator that performs four basic mathematical operations using Python functions.
 
 Program Description
 
-This program works like a basic mathematical calculator. It allows users to select an arithmetic operation from a displayed menu.
+The calculator accepts two numbers from the user and performs the operation selected from the menu.
 
-The program accepts two numbers from the user and calculates the result according to the selected operation.
+Main Features
 
-Four separate functions are created to perform the calculations:
+- Addition of two numbers.
+- Subtraction of two numbers.
+- Multiplication of two numbers.
+- Division of two numbers.
+- Repeated calculations using a while loop.
+- Handles division by zero with an appropriate message.
 
-1. "add()" – Adds two numbers and returns their sum.
-2. "subtract()" – Subtracts the second number from the first number.
-3. "multiply()" – Multiplies two given numbers.
-4. "divide()" – Divides the first number by the second number.
+Functions Used
 
-A "while" loop is used to keep the calculator running until the user chooses the Exit option.
+- "add()" – Adds two numbers.
+- "subtract()" – Finds the difference between two numbers.
+- "multiply()" – Multiplies two numbers.
+- "divide()" – Divides one number by another.
 
-Conditional statements are used to identify the user's selection. The program also checks division by zero to avoid an invalid calculation.
+Programming Concepts
 
-Algorithm / Working Steps
-
-1. Start the program.
-2. Display the available arithmetic operations.
-3. Ask the user to enter their choice.
-4. Read two numbers from the user.
-5. Call the corresponding mathematical function.
-6. Calculate the selected operation.
-7. Display the result.
-8. Repeat the menu until Exit is selected.
-9. Stop the program.
-
-Concepts Applied
-
-- User-defined functions
-- Arithmetic operators
-- While loop
-- Conditional statements
-- User input and output
-- Basic error handling
+- Function definition and function calling.
+- User input and output.
+- Arithmetic operators.
+- Conditional statements.
+- While loop.
+- Basic error handling.
 
 Learning Outcome
 
-Through this program, I learned how to divide a program into smaller functions and use conditional statements to perform different operations. I also understood how a loop can make a menu-driven application run repeatedly.
-
-Conclusion
-
-The Simple Calculator was implemented successfully using Python. It performs four basic arithmetic operations and provides a simple way to understand functions, loops, and decision-making statements.
+Through this program, I learned how to divide a problem into smaller functions and develop an interactive calculator using Python. I also understood how loops and conditional statements control program execution.
 
 ---
 
 Q2. Multiplication Tables Using Nested Loops ("patterns.py")
 
-Aim
+Objective
 
-To write a Python program using nested loops to generate multiplication tables from 1 to 10 in a systematic grid format.
+To create a Python program that displays multiplication tables from 1 to 10 using nested loops.
 
 Program Description
 
-A nested loop is a programming structure in which one loop is placed inside another loop.
+This program uses a loop inside another loop to generate multiplication results in a systematic grid format.
 
-In this program, two "for" loops are used to generate multiplication tables.
+The outer loop selects the number, and the inner loop performs multiplication with numbers from 1 to 10.
 
-The outer loop selects the number whose table is to be displayed. The inner loop performs multiplication from 1 to 10.
+Main Features
 
-For every iteration, the program multiplies the current outer loop value by the inner loop value and displays the result.
+- Generates multiplication tables from 1 to 10.
+- Uses two nested for loops.
+- Displays results in rows and columns.
+- Reduces repetitive coding.
+- Produces organized and readable output.
 
-The "print()" statement with "end=" "" helps display the values in the same row. Once an inner loop finishes, the next row is printed.
+Working Principle
 
-Algorithm / Working Steps
+1. The outer loop starts from 1 and ends at 10.
+2. It selects the current multiplication table.
+3. The inner loop runs from 1 to 10.
+4. Both loop values are multiplied.
+5. The result is displayed on the screen.
+6. After completing one row, the outer loop moves to the next number.
+7. The process continues until all tables are generated.
 
-1. Start the program.
-2. Initialize the outer loop from 1 to 10.
-3. Select the current multiplication table.
-4. Start the inner loop from 1 to 10.
-5. Multiply the outer loop value by the inner loop value.
-6. Display the multiplication result.
-7. Repeat the inner loop until all values are printed.
-8. Move to the next row.
-9. Continue until all ten tables are completed.
-10. Stop the program.
+Programming Concepts
 
-Sample Output
-
-1   2   3   4   5   6   7   8   9   10
-2   4   6   8   10  12  14  16  18  20
-3   6   9   12  15  18  21  24  27  30
-4   8   12  16  20  24  28  32  36  40
-...
-10  20  30  40  50  60  70  80  90  100
-
-Concepts Applied
-
-- Nested "for" loops
-- Outer and inner loops
-- "range()" function
-- Multiplication operator
-- Print statement
-- Output formatting
+- For loop.
+- Nested loops.
+- "range()" function.
+- Multiplication operator.
+- Print statement.
+- Output formatting using "end".
 
 Learning Outcome
 
-This program helped me understand how nested loops work and how repeated calculations can be performed automatically. I learned how to control two loops together to generate structured output.
-
-Conclusion
-
-The multiplication table program was successfully developed using nested loops. It demonstrates how loops can reduce repeated code and perform multiple calculations efficiently.
+This program helped me understand the relationship between outer and inner loops. I learned how nested loops can solve repetitive problems and generate structured output efficiently.
 
 ---
 
-Q3. Mathematical Operations Using Python Modules ("mymath.py" and "main.py")
+Q3. User-Defined Python Module ("mymath.py" and "main.py")
 
-Aim
+Objective
 
-To create a user-defined Python module containing mathematical functions and access those functions from another Python file using the "import" statement.
+To develop a user-defined Python module containing mathematical functions and access those functions from another Python file using the import statement.
 
 Program Description
 
-A Python module is a file that contains reusable Python code, including functions and variables.
+This program is divided into two Python files:
 
-In this assignment, the program is divided into two separate files:
+1. mymath.py
 
-1. "mymath.py" – Contains mathematical functions.
-2. "main.py" – Imports the module and executes the selected operations.
+This file contains reusable mathematical functions.
 
-Part A: mymath.py – Module File
-
-The "mymath.py" file contains three mathematical functions.
+Functions Available
 
 1. Factorial Function
 
-The factorial function calculates the product of all positive integers from 1 up to the given number.
-
-Example:
-
-Input: 5
-Calculation: 5 × 4 × 3 × 2 × 1
-Output: 120
+- Calculates the factorial of a given non-negative integer.
+- Uses multiplication and repetition to obtain the result.
+- Example: 5! = 120.
 
 2. Prime Number Function
 
-This function checks whether a given number is prime or not.
-
-A prime number is a number greater than 1 that has exactly two factors: 1 and itself.
-
-Example:
-
-Input: 7
-Output: Prime Number
+- Checks whether a given number is prime or not.
+- A prime number has exactly two positive factors: 1 and itself.
+- Example: 7 is a prime number.
 
 3. Reverse Number Function
 
-This function reverses the digits of a given integer.
+- Reverses the digits of a given integer.
+- Example: Input 1234 gives output 4321.
 
-Example:
+2. main.py
 
-Input: 1234
-Output: 4321
+This file acts as the main application.
 
-These functions are stored in one module so that they can be accessed and reused by another Python program.
-
-Part B: main.py – Main Program
-
-The "main.py" file is responsible for executing the mathematical operations.
-
-First, the module is imported using:
+It imports the "mymath.py" module using:
 
 import mymath
 
-After importing the module, the program displays a menu with the following options:
+The main program displays a menu with four choices:
 
-1. Calculate Factorial
-2. Check Prime Number
-3. Reverse Number
-4. Exit
+- Choice 1 – Calculate factorial.
+- Choice 2 – Check prime number.
+- Choice 3 – Reverse a number.
+- Choice 4 – Exit the program.
 
-The user selects an option, and the main program calls the corresponding function from the "mymath.py" file.
+The selected function is called from the imported module, and the result is displayed to the user.
 
-The result is then displayed on the screen.
+Advantages of Using Modules
 
-Algorithm / Working Steps
+- Makes programs easier to organize.
+- Allows functions to be reused.
+- Reduces duplicate code.
+- Makes debugging and maintenance easier.
+- Separates the main program from supporting functions.
 
-1. Create the "mymath.py" file.
-2. Define the factorial function.
-3. Define the prime-checking function.
-4. Define the reverse-number function.
-5. Create another file named "main.py".
-6. Import the module using "import mymath".
-7. Display the mathematical operations menu.
-8. Accept the user's choice.
-9. Call the selected function from the module.
-10. Display the result.
-11. Repeat until the user selects Exit.
-12. Stop the program.
+Programming Concepts
 
-Concepts Applied
-
-- User-defined modules
-- Functions and function calls
-- Import statement
-- Conditional statements
-- Loops
-- Return statements
-- Code reusability
+- User-defined modules.
+- Function creation.
+- Import statement.
+- Function calling.
+- Conditional statements.
+- User input.
+- Code reusability.
 
 Learning Outcome
 
-This program helped me understand how Python modules are created and how functions can be shared between different files.
-
-I also learned how the "import" statement connects two Python programs and makes code more organized, reusable, and easier to maintain.
-
-Conclusion
-
-The mathematical module program was successfully implemented using two Python files. It demonstrates the practical use of user-defined modules and explains how functions can be reused in different programs.
+By completing this program, I learned how to create a separate Python module, import it into another program, and use its functions. I also understood the importance of modular programming and code organization.
 
 ---
 
-Technologies and Tools Used
+Development Tools and Technologies
 
-The following tools and technologies were used to develop and manage this assignment:
+The following tools and technologies were used to develop and manage the assignment:
 
-- Python 3: Used to write and execute Python programs.
-- Visual Studio Code: Used as the code editor for developing the programs.
-- Git: Used for tracking changes in project files.
-- GitHub: Used to upload, store, and manage the assignment repository.
+- Python 3 – Programming language used to develop the programs.
+- Visual Studio Code – Used for writing and editing Python code.
+- Git – Used for tracking changes in project files.
+- GitHub – Used for storing and managing the assignment repository.
 
 ---
 
 How to Run the Programs
 
-Follow these steps to execute the Python programs:
+Follow these steps to execute the programs:
 
-1. Download or clone the assignment repository.
+1. Download or clone the GitHub repository.
 2. Open the project folder in Visual Studio Code.
 3. Make sure Python 3 is installed.
-4. Open the terminal in the project folder.
-5. Run the required Python file using the following commands.
+4. Open the terminal in Visual Studio Code.
+5. Select the required Python program.
+6. Execute the program using the appropriate command.
 
-For Simple Calculator
+Run the Calculator
 
 python calculator.py
 
-For Nested Loop Program
+Run the Nested Loop Program
 
 python patterns.py
 
-For Module-Based Program
+Run the Module-Based Program
 
 python main.py
 
-Note: Keep "mymath.py" and "main.py" in the same folder because the main program imports the mathematical module.
+Important: Keep "mymath.py" and "main.py" in the same folder because the main program imports the module.
 
 ---
 
@@ -289,55 +228,37 @@ The repository contains the following files:
 MCPP-Python-Assignment/
 │
 ├── calculator.py
-│
 ├── patterns.py
-│
 ├── mymath.py
-│
 ├── main.py
-│
 └── README.md
 
 File Description
 
-- "calculator.py" – Performs basic arithmetic calculations.
+- "calculator.py" – Performs basic arithmetic operations.
 - "patterns.py" – Generates multiplication tables using nested loops.
-- "mymath.py" – Stores reusable mathematical functions.
-- "main.py" – Imports and executes functions from the mathematical module.
+- "mymath.py" – Contains reusable mathematical functions.
+- "main.py" – Imports and executes the functions from the module.
 - "README.md" – Provides project information and program explanations.
 
 ---
 
-Overall Learning Outcomes
+Overall Learning Outcome
 
-By completing this assignment, I gained practical experience in Python programming and learned how to apply basic programming concepts to solve different problems.
+By completing this assignment, I gained practical experience in Python programming and understood how different programming concepts are used to solve problems.
 
-The assignment improved my understanding of:
+The assignment improved my understanding of functions, arithmetic operations, conditional statements, loops, nested loops, and user-defined modules.
 
-1. Developing programs using user-defined functions.
-2. Performing mathematical operations using Python.
-3. Applying nested loops to generate structured output.
-4. Creating and importing user-defined modules.
-5. Organizing programs into separate files.
-6. Using Git and GitHub to manage programming projects.
+I also gained experience in using Visual Studio Code, Git, and GitHub to develop, organize, and manage programming projects.
 
-This practical work also improved my logical thinking, problem-solving ability, and confidence in writing Python programs.
-
----
-
-Overall Conclusion
-
-All three programs were developed to demonstrate different concepts of Python programming.
-
-The calculator program introduced basic arithmetic operations and functions. The nested loop program demonstrated repeated execution and structured output generation. The module-based program showed how mathematical functions can be organized and reused across multiple Python files.
-
-Through this assignment, I gained practical knowledge of Python programming, code organization, and version control using Git and GitHub.
-
-The assignment helped me build a strong foundation for learning more advanced programming concepts.
+These activities helped improve my logical thinking, problem-solving ability, and confidence in writing Python programs.
 
 ---
 
 Author: Sumeet A H
 
-Repository: MCPP Python Assignment
+Repository: MCPP Python Programming Assignment
 
+Subject: Modern Computing and Python Programming
+
+End of Project
