@@ -3,9 +3,10 @@ MCPP – Python Programming Assignment
 Student Information
 
 - Name: Sumeet A H
-- USN: MT26CI106
+- USN: MT26CH106
 - Section: F
 - Subject: Modern Computing and Python Programming
+
 
 ---
 
@@ -21,9 +22,10 @@ Programs Included
 2. Multiplication Table Generator – Uses nested loops to generate multiplication tables from 1 to 10.
 3. Python Module Application – Demonstrates the creation and use of reusable functions through Python modules.
 
+
 ---
 
-Q1. Simple Calculator ("calculator.py")
+Q1. Simple Calculator (calculator.py)
 
 Objective
 
@@ -44,10 +46,10 @@ Main Features
 
 Functions Used
 
-- "add()" – Adds two numbers.
-- "subtract()" – Finds the difference between two numbers.
-- "multiply()" – Multiplies two numbers.
-- "divide()" – Divides one number by another.
+- add() – Adds two numbers.
+- subtract() – Finds the difference between two numbers.
+- multiply() – Multiplies two numbers.
+- divide() – Divides one number by another.
 
 Programming Concepts
 
@@ -62,9 +64,10 @@ Learning Outcome
 
 Through this program, I learned how to divide a problem into smaller functions and develop an interactive calculator using Python. I also understood how loops and conditional statements control program execution.
 
+
 ---
 
-Q2. Multiplication Tables Using Nested Loops ("patterns.py")
+Q2. Multiplication Tables Using Nested Loops (patterns.py)
 
 Objective
 
@@ -98,18 +101,19 @@ Programming Concepts
 
 - For loop.
 - Nested loops.
-- "range()" function.
+- range() function.
 - Multiplication operator.
 - Print statement.
-- Output formatting using "end".
+- Output formatting using end.
 
 Learning Outcome
 
 This program helped me understand the relationship between outer and inner loops. I learned how nested loops can solve repetitive problems and generate structured output efficiently.
 
+
 ---
 
-Q3. User-Defined Python Module ("mymath.py" and "main.py")
+Q3. User-Defined Python Module (mymath.py and main.py)
 
 Objective
 
@@ -146,7 +150,7 @@ Functions Available
 
 This file acts as the main application.
 
-It imports the "mymath.py" module using:
+It imports the mymath.py module using:
 
 import mymath
 
@@ -181,6 +185,7 @@ Learning Outcome
 
 By completing this program, I learned how to create a separate Python module, import it into another program, and use its functions. I also understood the importance of modular programming and code organization.
 
+
 ---
 
 Development Tools and Technologies
@@ -191,6 +196,7 @@ The following tools and technologies were used to develop and manage the assignm
 - Visual Studio Code – Used for writing and editing Python code.
 - Git – Used for tracking changes in project files.
 - GitHub – Used for storing and managing the assignment repository.
+
 
 ---
 
@@ -217,7 +223,8 @@ Run the Module-Based Program
 
 python main.py
 
-Important: Keep "mymath.py" and "main.py" in the same folder because the main program imports the module.
+Important: Keep mymath.py and main.py in the same folder because the main program imports the module.
+
 
 ---
 
@@ -235,11 +242,12 @@ MCPP-Python-Assignment/
 
 File Description
 
-- "calculator.py" – Performs basic arithmetic operations.
-- "patterns.py" – Generates multiplication tables using nested loops.
-- "mymath.py" – Contains reusable mathematical functions.
-- "main.py" – Imports and executes the functions from the module.
-- "README.md" – Provides project information and program explanations.
+- calculator.py – Performs basic arithmetic operations.
+- patterns.py – Generates multiplication tables using nested loops.
+- mymath.py – Contains reusable mathematical functions.
+- main.py – Imports and executes the functions from the module.
+- README.md – Provides project information and program explanations.
+
 
 ---
 
@@ -252,6 +260,7 @@ The assignment improved my understanding of functions, arithmetic operations, co
 I also gained experience in using Visual Studio Code, Git, and GitHub to develop, organize, and manage programming projects.
 
 These activities helped improve my logical thinking, problem-solving ability, and confidence in writing Python programs.
+
 
 ---
 
