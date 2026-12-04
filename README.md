@@ -3,7 +3,7 @@ MCPP – Python Programming Assignment
 Student Information
 
 - Name: Sumeet A H
-- USN: MT26CH106
+- USN: MT26CI106
 - Section: F
 - Subject: Modern Computing and Python Programming
 
